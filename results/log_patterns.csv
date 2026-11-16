@@ -1,0 +1,11 @@
+pattern,matching_lines,users,archives
+boost_request,16336,430,485
+config400,4274,615,722
+connection_reset,23939,506,561
+http401,174784,718,855
+network_exception,771357,756,886
+refresh_success,90343,716,853
+refresh_wait,79352,690,814
+resumed_error,6106,482,523
+time_limit,4210,377,424
+traffic_limit,1832,305,319

@@ -1,0 +1,26 @@
+client_type,os,devices
+desktop,macOs,2408
+desktop,windows,2644
+mobile,android,885797
+mobile,androidTv,17582
+mobile,ios,42028
+mobile,macOs,1041
+mobile,windows,24007
+string,string,2
+tv,androidTv,4850
+web,android-9,11
+web,iOS,251
+web,mac-os-x-13,2
+web,mac-os-x-15,61
+web,unknown,2273
+web,windows-10,1383
+web,windows-7,6
+web,windows-8-1,6
+web-extension,Android,160
+web-extension,Chromium OS,73
+web-extension,Linux,1625
+web-extension,Mac OS,440
+web-extension,Ubuntu,57
+web-extension,Windows,19478
+web-extension,,1
+,,1375294

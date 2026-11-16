@@ -1,0 +1,14 @@
+{
+  "archives": 926,
+  "archive_users": 787,
+  "files": 62550,
+  "app_files": 60848,
+  "unique_app_files_per_user": 45937,
+  "users_with_app_logs": 787,
+  "skipped_network_files": {
+    "vpn_access_log.txt": 844,
+    "vpn_error_log.txt": 844,
+    "pipster-net-probe.md": 14
+  },
+  "errors": []
+}

@@ -1,0 +1,8 @@
+user_connection_logs_02_26.csv 1317322
+user_connection_logs_03_04_26.csv 1506150
+user_connection_logs_05_26.csv 997914
+user_connection_logs_06_26.csv 2425983
+user_connection_logs_07_26(1).csv 3295038
+user_connection_logs_08_26.csv 5248691
+user_connection_logs_09_26.csv 7959312
+{'buyers': 19284, 'buyers_with_prior_no_subscription_connection': 5532, 'median_days': 9.50592454370949, 'p25_days': np.float64(2.9991322942274303), 'p75_days': np.float64(38.73486528858217), 'p90_days': np.float64(96.10353639159838), 'within_1_day': 561, 'users_with_no_subscription_connections': 1275196, 'ad_records': 7552651, 'ad_users': 414504, 'ad_min': '2025-11-29 00:00:01', 'ad_max': '2026-09-29 11:53:44.951452', 'ad_median_records_per_user': 3.0, 'ad_p90_records_per_user': np.float64(37.0)}
